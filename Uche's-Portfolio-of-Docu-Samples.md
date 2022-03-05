@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Title of my document](#Title-of-my-document)
+2. [My topic subtitle](#Title-of-my-subtitle)
+
 # Title of my document
 
 | Column 1 | Column 2 | Column 3 |
